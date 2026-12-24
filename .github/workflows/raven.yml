@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: Ylli-Berisha/git-raven@main
         with:
-          weather: auto   # today's forecast for the location on the profile
+          weather: Pristina   # today's forecast here (the profile spelling "prishtine" is not found)
       - name: Commit the new raven
         run: |
           # GitHub's image caches key on the file's path and ignore ?v=..., so the GIF
